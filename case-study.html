@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oem Sreypich · Portfolio Case Studies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playball&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f1e8;
+  --paper:#fffdf6;
+  --line:#e7e0cf;
+  --ink:#3a342f;
+  --ink-soft:#6b6058;
+  --red:#d9283a;
+  --red-deep:#9e1626;
+  --pink:#f8c6d4;
+  --pink-soft:#fdebf0;
+  --green:#6f9a4a;
+  --f-script:"Playball","Brush Script MT",cursive;
+  --f-body:"Quicksand","Avenir Next","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.65}
+a{color:var(--red-deep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* Part 1 – header */
+header{background:var(--paper);border-bottom:6px solid var(--green);padding:56px 0 44px}
+.name{font-family:var(--f-script);font-size:clamp(46px,8vw,72px);line-height:1.05;margin:0;color:var(--red)}
+.focus{margin:8px 0 22px;font-weight:700;font-size:19px;letter-spacing:.02em}
+.focus span{color:var(--ink-soft);font-weight:500}
+.bio{max-width:720px;font-size:19px;margin:0 0 26px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.contact a,.contact span{display:inline-block;padding:7px 16px;border-radius:999px;background:var(--pink-soft);border:1px solid var(--pink);text-decoration:none;font-weight:600;color:var(--ink);font-size:15px}
+.contact a:hover{background:var(--pink)}
+.contact b{color:var(--red-deep);font-weight:700;margin-right:4px}
+
+/* Part 2 – case studies */
+main{padding:40px 0 20px}
+.case{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:36px clamp(20px,4vw,44px);margin:0 0 40px;box-shadow:0 8px 22px #3a342f14}
+.case-no{font-weight:700;color:var(--green);letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:0}
+.case h2{font-family:var(--f-script);font-weight:400;font-size:clamp(34px,5vw,46px);margin:2px 0 4px;color:var(--red);line-height:1.15}
+.case .sub{margin:0 0 26px;color:var(--ink-soft);font-weight:600}
+.case h3{font-size:15px;text-transform:uppercase;letter-spacing:.12em;color:var(--red-deep);margin:30px 0 10px;padding-bottom:6px;border-bottom:2px dashed var(--pink)}
+.case h4{font-size:16px;margin:22px 0 10px}
+.case p{margin:0 0 12px}
+.case ul{margin:0 0 12px;padding-left:22px}
+.case li{margin:0 0 6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.tools li{margin:0;padding:4px 12px;border-radius:8px;background:#eef3e7;border:1px solid #cddcbc;font-size:14px;font-weight:600}
+.tools-label{font-weight:700;margin:16px 0 0}
+
+.grid{display:grid;gap:14px;margin:6px 0 8px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:13px;color:var(--ink-soft);margin-top:6px;text-align:center}
+.g2 figure img{aspect-ratio:4/3;object-fit:cover}
+.shots{max-width:640px}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:8px 0 14px}
+.stat{background:var(--pink-soft);border:1px solid var(--pink);border-radius:12px;padding:12px 16px}
+.stat strong{display:block;font-size:26px;color:var(--red-deep);line-height:1.2}
+.stat span{font-size:14px;color:var(--ink-soft);font-weight:600}
+
+.videos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:8px 0}
+.video{width:255px;max-width:100%}
+.video iframe{display:block;width:100%;height:455px;border:0;border-radius:12px;background:#000}
+.video p{text-align:center;font-size:14px;color:var(--ink-soft);margin:6px 0 0;font-weight:600}
+
+.reflect{background:#f3f7ee;border-left:5px solid var(--green);border-radius:0 12px 12px 0;padding:16px 20px;margin-top:12px}
+.reflect p{margin:0 0 8px}
+.reflect p:last-child{margin:0}
+.reflect b{color:var(--green)}
+
+footer{text-align:center;padding:10px 0 50px;color:var(--ink-soft);font-size:15px}
+
+@media (max-width:720px){
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:1fr 1fr}
+  .g2{grid-template-columns:1fr}
+  header{padding:40px 0 32px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1 class="name">Oem Sreypich</h1>
+    <p class="focus">Brand &amp; Content Creative <span>· Media &amp; Communication student, Royal University of Phnom Penh</span></p>
+    <p class="bio">I create social media content, promotion posters and short videos for brands, and I work on film sets as an assistant director and camera operator. I enjoy solving problems like how to help a local brand get noticed online and how to keep a busy shoot running on time.</p>
+    <ul class="contact">
+      <li><a href="mailto:kimberlysin82@gmail.com"><b>Email</b>kimberlysin82@gmail.com</a></li>
+      <li><a href="https://www.tiktok.com/@sreypichpich12" target="_blank" rel="noopener"><b>TikTok</b>@sreypichpich12</a></li>
+      <li><a href="https://oem-sreypich.github.io/portfolio/" target="_blank" rel="noopener"><b>Full portfolio</b>oem-sreypich.github.io/portfolio</a></li>
+      <li><span><b>Phone</b>096 911 7479</span></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Case study 1 -->
+  <article class="case" id="terra">
+    <p class="case-no">Case study 1</p>
+    <h2>TERRA Pub: Social Media &amp; Promotions</h2>
+    <p class="sub">Content Planner &amp; Digital Marketing · TERRA pub, Toul Kork · 1 year</p>
+
+    <h3>The Problem</h3>
+    <p>TERRA is a pub and eatery in Toul Kork with cocktails, live bands and football match nights. It runs many promotions and events, from match nights to holidays like Khmer New Year, and each one needs to reach people before it happens so they come in. The brand also needed to look and sound the same on Facebook, TikTok and Instagram.</p>
+
+    <h3>My Role &amp; Tools</h3>
+    <ul>
+      <li>I planned the content for promotions, events, match nights and holidays.</li>
+      <li>I designed the promotion posters, vouchers and menu.</li>
+      <li>I edited the event photos.</li>
+      <li>I ran TERRA's Facebook, TikTok and Instagram pages and posted all the content.</li>
+      <li>I managed the schedule for KOLs (influencers) who came to TERRA to promote it.</li>
+    </ul>
+    <p class="tools-label">Tools &amp; methods</p>
+    <ul class="tools">
+      <li>Canva</li><li>Adobe Photoshop</li><li>Meta Business Suite</li><li>Facebook</li><li>TikTok</li><li>Instagram</li><li>Content planning</li><li>KOL scheduling</li>
+    </ul>
+
+    <h3>Final Outcome</h3>
+    <h4>Promotion posters I designed</h4>
+    <div class="grid g4">
+      <figure><img src="case-study/terra-cocktails.jpg" alt="TERRA cocktails poster" width="540" height="675" loading="lazy"><figcaption>Cocktails</figcaption></figure>
+      <figure><img src="case-study/terra-10plus4.jpg" alt="TERRA 10 plus 4 beer promotion poster" width="540" height="675" loading="lazy"><figcaption>10 + 4 beer promo</figcaption></figure>
+      <figure><img src="case-study/terra-newyear.jpg" alt="Khmer New Year voucher poster" width="540" height="675" loading="lazy"><figcaption>Khmer New Year voucher</figcaption></figure>
+      <figure><img src="case-study/terra-liveband.jpg" alt="The Weekend live band poster" width="540" height="675" loading="lazy"><figcaption>Live band night</figcaption></figure>
+    </div>
+    <h4>Event photos I edited</h4>
+    <div class="grid g2 shots">
+      <figure><img src="case-study/terra-match.jpg" alt="Guests toasting during a football match" width="720" height="720" loading="lazy"><figcaption>Match night</figcaption></figure>
+      <figure><img src="case-study/terra-cocktail-photo.jpg" alt="Two guests with cocktails under pink light" width="756" height="756" loading="lazy"><figcaption>Cocktail night</figcaption></figure>
+    </div>
+    <h4>The pages I ran</h4>
+    <div class="stats">
+      <div class="stat"><strong>12K</strong><span>Facebook followers · 145 posts</span></div>
+      <div class="stat"><strong>49.6K</strong><span>TikTok likes · 1,087 followers</span></div>
+      <div class="stat"><strong>11.2K</strong><span>Instagram views in 30 days · 376 followers</span></div>
+    </div>
+    <div class="grid g3 shots">
+      <figure><img src="case-study/terra-facebook.jpg" alt="TERRA Facebook page" width="462" height="1000" loading="lazy"><figcaption>Facebook</figcaption></figure>
+      <figure><img src="case-study/terra-tiktok.jpg" alt="TERRA TikTok profile" width="462" height="1000" loading="lazy"><figcaption>TikTok</figcaption></figure>
+      <figure><img src="case-study/terra-instagram.jpg" alt="TERRA Instagram profile" width="462" height="1000" loading="lazy"><figcaption>Instagram</figcaption></figure>
+    </div>
+
+    <h3>Reflection</h3>
+    <div class="reflect">
+      <p><b>What worked:</b> Planning posts around real events like match nights, live bands and holidays gave people a clear reason to visit, and the Facebook page now has 12K followers.</p>
+      <p><b>Next time:</b> I would set a clear goal for each post and track which posts bring customers in, and I would put more work into Instagram, which is still the smallest page.</p>
+    </div>
+  </article>
+
+  <!-- Case study 2 -->
+  <article class="case" id="petsense">
+    <p class="case-no">Case study 2</p>
+    <h2>Pet Sense: TikTok Videos for a Pet Snack Brand</h2>
+    <p class="sub">Freelance Content Creator · Pet Sense</p>
+
+    <h3>The Problem</h3>
+    <p>Pet Sense is a Cambodian brand of pet snacks for dogs, cats and birds. The brand needed short TikTok videos that make pet owners stop scrolling, show the snacks with real pets, and tell people about new and restocked products.</p>
+
+    <h3>My Role &amp; Tools</h3>
+    <ul>
+      <li>I came up with the video ideas, like a sniff game, an unboxing and customer feedback from a cat café.</li>
+      <li>I made 9 TikTok videos for the Pet Sense account.</li>
+      <li>I wrote the captions in Khmer and English, with hashtags for pet owners.</li>
+    </ul>
+    <p class="tools-label">Tools &amp; methods</p>
+    <ul class="tools">
+      <li>CapCut</li><li>TikTok</li><li>Short-form video</li><li>Caption writing (Khmer &amp; English)</li><li>Hashtags</li>
+    </ul>
+
+    <h3>Final Outcome</h3>
+    <div class="stats">
+      <div class="stat"><strong>9</strong><span>TikTok videos</span></div>
+      <div class="stat"><strong>26.1K</strong><span>total views</span></div>
+      <div class="stat"><strong>507</strong><span>likes</span></div>
+      <div class="stat"><strong>12.1K</strong><span>views on the best video</span></div>
+    </div>
+    <p>My three best videos (tap to play):</p>
+    <div class="videos">
+      <div class="video"><iframe src="https://www.tiktok.com/player/v1/7574414588607810836?music_info=1&amp;description=1" title="Pet Sense TikTok: corgi in the grass" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><p>Corgi in the grass · 12.1K views</p></div>
+      <div class="video"><iframe src="https://www.tiktok.com/player/v1/7573317791214816532?music_info=1&amp;description=1" title="Pet Sense TikTok: cat café feedback" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><p>Cat café feedback · 7.8K views</p></div>
+      <div class="video"><iframe src="https://www.tiktok.com/player/v1/7576539786870099256?music_info=1&amp;description=1" title="Pet Sense TikTok: Rainbow Wellness for parrots" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><p>Rainbow Wellness for parrots · 3.3K views</p></div>
+    </div>
+    <p>See all the videos on <a href="https://www.tiktok.com/@petsense.kh" target="_blank" rel="noopener">Pet Sense's TikTok</a>.</p>
+
+    <h3>Reflection</h3>
+    <div class="reflect">
+      <p><b>What worked:</b> Fun stories with real pets did best: the corgi video reached 12.1K views and the cat café feedback video 7.8K, while plain product videos stayed around 500 views.</p>
+      <p><b>Next time:</b> I would make more story and customer-feedback videos, and I would test a stronger hook in the first three seconds of the product videos.</p>
+    </div>
+  </article>
+
+  <!-- Case study 3 -->
+  <article class="case" id="film">
+    <p class="case-no">Case study 3</p>
+    <h2>Assistant Director on a Film Shoot</h2>
+    <p class="sub">Assistant Director · film production</p>
+
+    <h3>The Problem</h3>
+    <p>A film shoot has many people, including the actors, the camera team and the crew, and only a short time at each location. My challenge was to keep everyone on schedule, fed and ready, so the director could get every planned shot.</p>
+
+    <h3>My Role &amp; Tools</h3>
+    <ul>
+      <li>I made the schedule for the actors.</li>
+      <li>I set the timing for the camera team and directed them during the shoot.</li>
+      <li>I prepared food for the crew.</li>
+      <li>I helped get the actors ready on set.</li>
+    </ul>
+    <p class="tools-label">Tools &amp; methods</p>
+    <ul class="tools">
+      <li>Shooting schedule</li><li>Time plan for the camera team</li><li>On-set direction</li><li>Crew coordination</li>
+    </ul>
+
+    <h3>Final Outcome</h3>
+    <div class="grid g2 shots">
+      <figure><img src="case-study/ad-river.jpg" alt="Film crew shooting by the river under umbrellas" width="750" height="1000" loading="lazy"><figcaption>On set by the river</figcaption></figure>
+      <figure><img src="case-study/ad-actor.jpg" alt="Sreypich fixing an actor's hair on set" width="1000" height="753" loading="lazy"><figcaption>Getting the actor ready</figcaption></figure>
+    </div>
+
+    <h3>Reflection</h3>
+    <div class="reflect">
+      <p><b>What worked:</b> A clear schedule for the actors and the camera team kept the day organised and helped the shoot move from one shot to the next.</p>
+      <p><b>Next time:</b> I would share the schedule with everyone the day before and plan extra time for outdoor scenes, because weather by the river can slow the shoot down.</p>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <p>Oem Sreypich · Phnom Penh, Cambodia · <a href="https://oem-sreypich.github.io/portfolio/">See my full portfolio</a></p>
+</footer>
+
+</body>
+</html>
